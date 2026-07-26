@@ -1,0 +1,41 @@
+{
+  "profile_name": "wallpost",
+  "assembly_prefix": "WP_",
+  "assembly_type": "WALLPOST",
+  "paper_size": "A4",
+  "scale": "1:10",
+  "views": ["FRONT", "TOP"],
+  "section_view_rules": {
+    "enabled": false,
+    "min_stiffeners_for_section": 99,
+    "preferred_position": "mid_height"
+  },
+  "detail_view_rules": {
+    "enabled": true,
+    "bolt_density_threshold": 6,
+    "preferred_regions": ["base", "top"]
+  },
+  "dimensions": {
+    "overall_length": true,
+    "overall_depth": false,
+    "flange_width": false,
+    "web_thickness": false,
+    "stiffener_spacing": false,
+    "hole_grid": true,
+    "edge_distances": true
+  },
+  "marks": {
+    "part_marks": true,
+    "bolt_marks": true,
+    "plate_side_marks": ["BP"],
+    "group_similar_stiffeners": false
+  },
+  "table": {
+    "enabled": true,
+    "columns": ["Mark", "Profile", "No.", "Length"]
+  },
+  "title_block": {
+    "enabled": true,
+    "fields": ["drawing_title", "assembly_position", "project", "date", "scale", "drawn_by"]
+  }
+}

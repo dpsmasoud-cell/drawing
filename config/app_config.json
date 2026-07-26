@@ -1,0 +1,36 @@
+{
+  "app": {
+    "name": "Tekla Smart Drawing Automation Engine",
+    "version": "1.0.0",
+    "language": "en",
+    "theme": "proop_dark"
+  },
+  "tekla": {
+    "dll_path": "C:\\Program Files\\Tekla Structures\\2024.0\\bin",
+    "model": null,
+    "connection_timeout_sec": 10,
+    "use_mock_when_unavailable": true
+  },
+  "templates": {
+    "assembly_template": "templates/assembly_template.tpl",
+    "single_part_template": "templates/single_part_template.tpl"
+  },
+  "drawing": {
+    "default_paper": "A4",
+    "default_scale": "1:20",
+    "allow_paper_oversize": true,
+    "auto_optimize_layout": true
+  },
+  "logging": {
+    "level": "INFO",
+    "file_enabled": true,
+    "max_file_size_mb": 10,
+    "backup_count": 5,
+    "console_enabled": true
+  },
+  "ui": {
+    "sidebar_width": 240,
+    "log_panel_height": 200,
+    "preview_dpi": 96
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "description": "Default rules shared across all assembly profiles. Profile-specific rules override these.",
+  "view_rules": {
+    "FRONT": {
+      "hidden_lines": false,
+      "show_holes": true,
+      "show_bolts": true,
+      "show_welds": false,
+      "view_direction": "FRONT"
+    },
+    "SIDE": {
+      "hidden_lines": false,
+      "show_holes": false,
+      "show_bolts": true,
+      "show_welds": false,
+      "view_direction": "SIDE"
+    },
+    "TOP": {
+      "hidden_lines": true,
+      "show_holes": true,
+      "show_bolts": true,
+      "show_welds": false,
+      "view_direction": "TOP"
+    }
+  },
+  "dimension_rules": {
+    "overall": true,
+    "main_structural": true,
+    "connection": true,
+    "hole": true,
+    "stiffener": true,
+    "plate": true,
+    "exaggeration_threshold_mm": 5.0,
+    "exaggeration_levels": {
+      "strong": 3.0,
+      "medium": 6.0,
+      "normal": 10.0
+    }
+  },
+  "mark_rules": {
+    "part_marks": true,
+    "bolt_marks": true,
+    "plate_side_marks": true,
+    "collision_detection": true,
+    "mark_grouping": true,
+    "group_threshold": 3
+  },
+  "paper_sizes": {
+    "A4": {"width_mm": 210, "height_mm": 297},
+    "A3": {"width_mm": 297, "height_mm": 420},
+    "A2": {"width_mm": 420, "height_mm": 594},
+    "A1": {"width_mm": 594, "height_mm": 841}
+  },
+  "scale_options": ["1:5", "1:10", "1:15", "1:20", "1:25", "1:30", "1:40", "1:50", "1:75", "1:100"],
+  "density_thresholds": {
+    "low_max": 60,
+    "medium_max": 80,
+    "high_max": 100
+  }
+}

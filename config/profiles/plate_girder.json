@@ -1,0 +1,41 @@
+{
+  "profile_name": "plate_girder",
+  "assembly_prefix": "PG",
+  "assembly_type": "PLATE_GIRDER",
+  "paper_size": "A3",
+  "scale": "1:20",
+  "views": ["FRONT", "TOP", "SIDE", "SECTION_A"],
+  "section_view_rules": {
+    "enabled": true,
+    "min_stiffeners_for_section": 4,
+    "preferred_position": "mid_span"
+  },
+  "detail_view_rules": {
+    "enabled": true,
+    "bolt_density_threshold": 6,
+    "preferred_regions": ["supports", "field_splice"]
+  },
+  "dimensions": {
+    "overall_length": true,
+    "overall_depth": true,
+    "flange_width": true,
+    "web_thickness": true,
+    "stiffener_spacing": true,
+    "hole_grid": true,
+    "edge_distances": true
+  },
+  "marks": {
+    "part_marks": true,
+    "bolt_marks": true,
+    "plate_side_marks": ["FP", "WB", "FG"],
+    "group_similar_stiffeners": true
+  },
+  "table": {
+    "enabled": true,
+    "columns": ["Mark", "Profile", "No.", "Length"]
+  },
+  "title_block": {
+    "enabled": true,
+    "fields": ["drawing_title", "assembly_position", "project", "date", "scale", "drawn_by"]
+  }
+}
